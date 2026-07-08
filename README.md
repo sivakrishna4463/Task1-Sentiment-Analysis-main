@@ -196,7 +196,7 @@ The notebook generates:
 
 ## 👤 Author
 
-**VELLANKI SANTHOSH**
+**K.SIVA KRISHNA**
 B.Tech Student | Vijayawada
 Project: Basic ML Task — Sentiment Analysis
 
